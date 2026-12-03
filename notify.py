@@ -21,22 +21,3 @@ url = (
 
 with urllib.request.urlopen(url) as response:
     print("Status:", response.status)
-點擊右上角綠色的 「Commit changes...」，在彈出視窗再點一次 「Commit changes」 儲存檔案。   接著點專案上方選單的 「Actions」 分頁。   若看到工作流程列表或提示，點選 「set up a workflow yourself」（或搜尋 Python application 點 Configure）。   檔名保持 .github/workflows/blank.yml（或 python-app.yml），將內容全部清空並貼上以下設定（加入 workflow_dispatch，讓我們可以按按鈕手動測試）：YAMLname: Telegram Notify
-
-on:
-  workflow_dispatch:
-
-jobs:
-  send-notification:
-    runs-on: ubuntu-latest
-    steps:
-      - name: Checkout code
-        uses: actions/checkout@v4
-
-      - name: Set up Python
-        uses: actions/setup-python@v5
-        with:
-          python-version: "3.11"
-
-      - name: Run notification script
-        run: python notify.py
