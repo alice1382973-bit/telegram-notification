@@ -4,7 +4,7 @@ import requests
 # 1. Telegram 設定（依作業需求寫入程式碼）
 # =========================
 TELEGRAM_BOT_TOKEN = "8985673964:AAESQvUiNgf_GmVN0OwrV-a-83fMx-JVjK8"
-TELEGRAM_CHAT_ID = "你的_TELEGRAM_CHAT_ID"
+TELEGRAM_CHAT_ID = "9228138679"
 
 # =========================
 # 2. 地點與降雨門檻設定
